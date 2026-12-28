@@ -1,0 +1,1 @@
+{"description":"Build correct wa.me links for Saudi mobile numbers, with Arabic message encoding. No dependencies.","exports":"./src/whatsapp-link.js","keywords":["whatsapp","wa.me","saudi","arabic","small-business"],"license":"MIT","main":"src/whatsapp-link.js","name":"saudi-whatsapp-link","scripts":{"test":"node --test"},"type":"module","version":"1.0.0"}
